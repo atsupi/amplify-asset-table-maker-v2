@@ -1,27 +1,26 @@
-# React + TypeScript + Vite
+# amplify-asset-table-maker-v2
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![CI](https://github.com/atsupi/amplify-asset-table-maker-v2/actions/workflows/ci.yml/badge.svg)](https://github.com/atsupi/amplify-asset-table-maker-v2/actions/workflows/ci.yml)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)
+![AWS Amplify](https://img.shields.io/badge/AWS-Amplify-FF9900?logo=awsamplify&logoColor=white)
 
-Currently, two official plugins are available:
+備品・アセット情報の登録および一覧管理を行う、React + TypeScript + Vite と AWS Amplify ベースのフルスタック Web アプリケーションです。
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React, TypeScript (Strict Mode), Vite
+- **Backend / Cloud:** AWS Amplify, Amazon DynamoDB, AWS AppSync, Amazon Cognito
+- **Testing & CI:** Vitest, GitHub Actions
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## Getting Started
 
-- Configure the top-level `parserOptions` property like this:
+```bash
+# 依存パッケージのインストール
+npm install
 
-```js
-   parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-   },
+# 開発サーバーの起動
+npm run dev
+
+# 型チェック & 単体テストの実行
+npx tsc --noEmit && npx vitest run
 ```
-
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
